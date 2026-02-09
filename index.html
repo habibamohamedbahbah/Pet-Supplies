@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Supplies - Pawluxe</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <img src="https://themes.zluck.in/html/pawluxe/sources/img/logo.svg" alt="Pet Supplies">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">SHOP</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">SERVICES</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+          <li class="nav-item">
+            <a class="nav-link cart-icon" href="#">
+              <i class="bi bi-cart3"></i>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link favorite-icon" href="#">
+              <i class="bi bi-heart"></i>
+              <span class="favorite-count-badge"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="text">
+        <h1>Premium Pet <span>Supplies</span></h1>
+        <p>Pet food, toys & accessories online</p>
+        <button class="btn-hero">Buy Now</button>
+      </div>
+      <div class="image">
+        <img src="https://themes.zluck.in/html/pawluxe/sources/img/hero.png" alt="Pets">
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories">
+    <div class="container">
+      <img src="https://themes.zluck.in/html/pawluxe/sources/img/titlePaw.svg" alt="Title Paw Icon" class="title-paw-icon">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <div class="category-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Food1.png" alt="Food"></div>
+          <p>Food</p>
+        </div>
+        <div class="category-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Food2.png" alt="Toys"></div>
+          <p>Toys</p>
+        </div>
+        <div class="category-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Food3.png" alt="Accessories"></div>
+          <p>Accessories</p>
+        </div>
+        <div class="category-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Food4.png" alt="Grooming"></div>
+          <p>Grooming</p>
+        </div>
+        <div class="category-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Food5.png" alt="Healthcare"></div>
+          <p>Healthcare</p>
+        </div>
+        <div class="category-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Food6.png" alt="Clothing"></div>
+          <p>Clothing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Section -->
+  <section class="promo">
+    <div class="container">
+      <div class="promo-content">
+        <div class="text">
+          <h2>Pawsome Savings!</h2>
+          <p>Premium meals to make your pet purr.</p>
+          <button class="shop-now-btn">Shop Now</button>
+          <div class="save-badge">
+            Save up to <span>10%</span>
+          </div>
+        </div>
+        <div class="image-container">
+          <img src="https://themes.zluck.in/html/pawluxe/sources/img/dogs.png" alt="Dogs">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="shop">
+    <div class="container">
+      <img src="https://themes.zluck.in/html/pawluxe/sources/img/titlePaw.svg" alt="Title Paw Icon" class="title-paw-icon">
+      <h2>Tasty Choices for Your Pets</h2>
+      <div class="shop-grid">
+        <!-- Product 1 -->
+        <div class="product-item">
+          <div class="product-image">
+            <img src="https://themes.zluck.in/html/pawluxe/sources/img/product/product1.png" alt="pawluxe Fresh Bites">
+            <button class="favorite-btn" title="Add to favorites">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+          <p class="product-name">pawluxe Fresh Bites</p>
+          <div class="rating">
+            <i class="bi bi-star-fill" data-value="1"></i>
+            <i class="bi bi-star-fill" data-value="2"></i>
+            <i class="bi bi-star-fill" data-value="3"></i>
+            <i class="bi bi-star-fill" data-value="4"></i>
+            <i class="bi bi-star-fill" data-value="5"></i>
+          </div>
+          <h4 class="price">$12.99</h4>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-item">
+          <div class="product-image">
+            <img src="https://themes.zluck.in/html/pawluxe/sources/img/product/product2.png" alt="NutriPaw Feast">
+            <button class="favorite-btn" title="Add to favorites">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+          <p class="product-name">NutriPaw Feast</p>
+          <div class="rating">
+            <i class="bi bi-star-fill" data-value="1"></i>
+            <i class="bi bi-star-fill" data-value="2"></i>
+            <i class="bi bi-star-fill" data-value="3"></i>
+            <i class="bi bi-star" data-value="4"></i>
+            <i class="bi bi-star" data-value="5"></i>
+          </div>
+          <h4 class="price">$15.99</h4>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-item">
+          <div class="product-image">
+            <img src="https://themes.zluck.in/html/pawluxe/sources/img/product/product3.png" alt="Daily Dog Feast">
+            <button class="favorite-btn" title="Add to favorites">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+          <p class="product-name">Daily Dog Feast</p>
+          <div class="rating">
+            <i class="bi bi-star-fill" data-value="1"></i>
+            <i class="bi bi-star-fill" data-value="2"></i>
+            <i class="bi bi-star-fill" data-value="3"></i>
+            <i class="bi bi-star-half" data-value="4"></i>
+            <i class="bi bi-star" data-value="5"></i>
+          </div>
+          <h4 class="price">$20.99</h4>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-content">
+        <img src="https://themes.zluck.in/html/pawluxe/sources/img/titlePaw.svg" alt="Title Paw Icon" class="title-paw-icon">
+        <h2>About Us</h2>
+        <h5>Building Happy Homes for Pets & Owners</h5>
+        <p>Our journey began with a simple mission - to bring joy and comfort to pets and peace of mind to their owners. We carefully curate products that promote health, happiness, and play. With us, you'll always find a partner who truly cares for your furry, feathery, or finned friend.</p>
+        <button class="discover-btn">Discover More</button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Shop Section 2 -->
+  <section id="shop2" class="shop">
+    <div class="container">
+      <img src="https://themes.zluck.in/html/pawluxe/sources/img/titlePaw.svg" alt="Title Paw Icon" class="title-paw-icon">
+      <h2>Playtime Favorites</h2>
+      <div class="shop-grid">
+        <!-- Product 4 -->
+        <div class="product-item">
+          <div class="product-image">
+            <img src="https://themes.zluck.in/html/pawluxe/sources/img/product/product7.png" alt="Dental Chews">
+            <button class="favorite-btn" title="Add to favorites">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+          <p class="product-name">Dental Chews</p>
+          <div class="rating">
+            <i class="bi bi-star-fill" data-value="1"></i>
+            <i class="bi bi-star-fill" data-value="2"></i>
+            <i class="bi bi-star-fill" data-value="3"></i>
+            <i class="bi bi-star" data-value="4"></i>
+            <i class="bi bi-star" data-value="5"></i>
+          </div>
+          <h4 class="price">$12.99</h4>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-item">
+          <div class="product-image">
+            <img src="https://themes.zluck.in/html/pawluxe/sources/img/product/product6.png" alt="KONG Classic">
+            <button class="favorite-btn" title="Add to favorites">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+          <p class="product-name">KONG Classic</p>
+          <div class="rating">
+            <i class="bi bi-star-fill" data-value="1"></i>
+            <i class="bi bi-star-fill" data-value="2"></i>
+            <i class="bi bi-star-fill" data-value="3"></i>
+            <i class="bi bi-star-fill" data-value="4"></i>
+            <i class="bi bi-star-fill" data-value="5"></i>
+          </div>
+          <h4 class="price">$35.99</h4>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-item">
+          <div class="product-image">
+            <img src="https://themes.zluck.in/html/pawluxe/sources/img/product/product8.png" alt="Nylabone">
+            <button class="favorite-btn" title="Add to favorites">
+              <i class="bi bi-heart"></i>
+            </button>
+          </div>
+          <p class="product-name">Nylabone</p>
+          <div class="rating">
+            <i class="bi bi-star-fill" data-value="1"></i>
+            <i class="bi bi-star-fill" data-value="2"></i>
+            <i class="bi bi-star-fill" data-value="3"></i>
+            <i class="bi bi-star" data-value="4"></i>
+            <i class="bi bi-star" data-value="5"></i>
+          </div>
+          <h4 class="price">$10.99</h4>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <img src="https://themes.zluck.in/html/pawluxe/sources/img/titlePaw.svg" alt="Title Paw Icon" class="title-paw-icon">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Services/service1.png" alt="Grooming"></div>
+          <h5>Grooming</h5>
+          <p>Keep your pet looking and feeling great with professional grooming, including baths, trims, and coat care for a healthy shine.</p>
+          <button class="learn-more-btn">Learn More</button>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Services/service2.png" alt="Boarding"></div>
+          <h5>Boarding</h5>
+          <p>Relax knowing your furry friend is safe and comfortable with our stress-free boarding and personal care.</p>
+          <button class="learn-more-btn">Learn More</button>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Services/service3.png" alt="Training"></div>
+          <h5>Training</h5>
+          <p>Help your pet thrive with expert training in obedience, behavior, and fun activities for a well-behaved companion.</p>
+          <button class="learn-more-btn">Learn More</button>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Services/service4.png" alt="Veterinary Care"></div>
+          <h5>Veterinary Care</h5>
+          <p>Keep your pet healthy with professional veterinary care, including check-ups, vaccinations, and treatments.</p>
+          <button class="learn-more-btn">Learn More</button>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Services/service5.png" alt="Spa"></div>
+          <h5>Spa</h5>
+          <p>Pamper your pet with relaxing spa services designed to soothe, rejuvenate, and refresh, from paw-dicures to soothing massages.</p>
+          <button class="learn-more-btn">Learn More</button>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-item">
+          <div class="icon"><img src="https://themes.zluck.in/html/pawluxe/sources/img/Services/service6.png" alt="Basic Health Check-ups"></div>
+          <h5>Basic Health Check-ups</h5>
+          <p>Routine check-ups for your pet's well-being, offering preventive care, health assessments, and early detection of any potential issues.</p>
+          <button class="learn-more-btn">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="contact">
+    <div class="newsletter">
+      <div class="container">
+        <h2>Stay Connected with Pawluxe!</h2>
+        <p>Join our pack and get exclusive offers, pet care tips, and the latest updates straight to your inbox.</p>
+        <form>
+          <div class="form-group">
+            <input type="email" placeholder="Enter your email address" required>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Enter your pet's name" required>
+          </div>
+          <div class="form-group">
+            <input type="number" placeholder="Enter your pet's age" min="0" max="30">
+          </div>
+          <button type="submit">Subscribe Now</button>
+        </form>
+        <img src="https://themes.zluck.in/html/pawluxe/sources/img/footer-dogs.png" alt="Dogs" class="dogs-image">
+      </div>
+    </div>
+
+    <!-- Main Footer -->
+    <div class="main-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <p>Made by Habiba Muhammad @2026</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
